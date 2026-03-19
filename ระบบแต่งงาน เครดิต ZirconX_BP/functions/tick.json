@@ -1,0 +1,6 @@
+{
+    "values": [
+        "world_join/tick",
+        "distance_renderer/tick"
+    ]
+}

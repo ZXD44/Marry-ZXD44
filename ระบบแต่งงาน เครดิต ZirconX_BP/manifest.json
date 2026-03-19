@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "§l§dระบบแต่งงาน เครดิต ZirconX",
+        "description": "ระบบแต่งงานที่ครบวงจรที่สุด (โดยใช้คำสั่ง /zx:marry) เครดิต ZirconX",
+        "uuid": "8c1e524e-f389-4dd9-b842-e4a670a574a4",
+        "version": [1, 0, 7],
+        "min_engine_version": [1, 21, 100]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "dcedfd15-fd12-4aca-ad82-651521e30534",
+            "version": [1, 0, 6]
+        },
+        {
+            "language": "javascript",
+            "type": "script",
+            "uuid": "50f3bc4e-9c29-4549-9bb3-9297266c4e0b",
+            "version": [1, 0, 0],
+            "entry": "scripts/main.js"
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "2.1.0"
+        },
+        {
+            "module_name": "@minecraft/server-ui",
+            "version": "2.0.0"
+        }
+    ],
+    "metadata": {
+        "authors": [
+            "ZirconX"
+        ]
+    }
+}

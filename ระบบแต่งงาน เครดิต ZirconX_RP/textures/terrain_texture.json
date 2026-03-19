@@ -1,0 +1,9 @@
+{
+    "resource_pack_name": "zx",
+    "texture_name": "atlas.terrain",
+    "texture_data": {
+		"zx:empty": {
+			"textures": "textures/blocks/misc/empty"
+		}
+    }
+}

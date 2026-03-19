@@ -1,0 +1,18 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.jump": {
+            "animation_length": 0.2,
+            "loop": true,
+            "bones": {
+                "main_group": {
+                    "position": [
+                        0,
+                        "variable.pos",
+                        0
+                    ]
+                }
+            }
+        }
+    }
+}

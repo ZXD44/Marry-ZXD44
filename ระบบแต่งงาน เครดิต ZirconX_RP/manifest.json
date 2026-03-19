@@ -1,0 +1,23 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "§l§dทรัพยากรระบบแต่งงาน เครดิต ZirconX",
+        "description": "ทรัพยากรสำหรับระบบแต่งงาน เครดิต ZirconX",
+        "uuid": "eb9992e5-9319-4e2a-af59-5c3927f44897",
+        "version": [1, 0, 7],
+        "min_engine_version": [1, 21, 100]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "3bf0f2c2-0c40-4521-a353-3e24b88b0d14",
+            "version": [1, 0, 6]
+        }
+    ],
+    "metadata": {
+        "authors": [
+            "ZirconX",
+            "ZirconX"
+        ]
+    }
+}
